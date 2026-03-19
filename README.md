@@ -42,4 +42,47 @@ It consolidates important interview topics like:
 
 ---
 
-## 📂 Repository Structure
+
+## 🛠️ How to Use
+
+1. Start with **Basics**
+2. Move to **Architecture & IPC**
+3. Cover **Advanced topics**
+4. Practice interview questions
+5. Use the live guide for quick revision
+
+---
+
+## 💡 Who Should Use This?
+
+- 2–8 years Embedded Developers  
+- Android HAL / Automotive engineers  
+- Engineers transitioning to RTOS  
+- Interview preparation (Tier-1 companies)
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!  
+
+You can:
+- Add new interview questions  
+- Improve explanations  
+- Share real interview experiences  
+
+---
+
+## ⭐ Support
+
+If you find this useful:
+
+- ⭐ Star this repo  
+- 🔗 Share with your network  
+- 💬 Contribute improvements  
+
+---
+
+## 📬 Contact
+
+For queries or collaboration, feel free to connect.
